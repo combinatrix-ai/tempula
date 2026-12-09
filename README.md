@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/hmirin/tempula/blob/main/img/tempula.png?raw=true" width="160" alt="A smiling shrimp tempura">
+  <img src="https://github.com/combinatrix-ai/tempula/blob/main/img/tempula.png?raw=true" width="160" alt="A smiling shrimp tempura">
 </p>
 
 <h1 align="center">tempula</h1>
