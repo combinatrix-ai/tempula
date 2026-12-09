@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tempula"
+version = "0.1.0"
+description = "Temporary files and directories with process-scoped cleanup"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [
+    {name = "hmirin"},
+]
+keywords = [
+    "temporary directory",
+    "tempdir",
+    "tmpdir",
+    "temp",
+    "tempfile",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Topic :: Utilities",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/hmirin/tempula"
+Issues = "https://github.com/hmirin/tempula/issues"
+
+[tool.setuptools.packages.find]
+include = ["tempula"]
+
+[tool.uv]
+package = true
+
+[dependency-groups]
+dev = [
+    "pytest>=7.0.1",
+]
